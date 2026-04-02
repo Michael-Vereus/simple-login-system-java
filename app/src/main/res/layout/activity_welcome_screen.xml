@@ -13,7 +13,7 @@
         android:layout_gravity="center"
         android:layout_width="300dp"
         android:layout_height="wrap_content"
-        android:text="Welcome to our Simple app, \nCurrently the app is in progress try again later okay ?"
+        android:text="@string/title_welcome"
     />
 
     <Button
@@ -22,6 +22,6 @@
         android:layout_marginTop="20dp"
         android:layout_width="200dp"
         android:layout_height="wrap_content"
-        android:text="Log Out"
+        android:text="@string/log_out"
     />
 </LinearLayout>
