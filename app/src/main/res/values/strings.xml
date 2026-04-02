@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">simpleLoginSystem</string>
+    <string name="test">test</string>
+    <string name="username">Username :</string>
+    <string name="password">Password :</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="enter_username">Enter Username</string>
+    <string name="login">Login</string>
+    <string name="res">result</string>
+    <string name="title">Login Page</string>
+    <string name="sign_up_title">Sign Up Page</string>
+    <string name="sign_up_btn">Sign Up</string>
+    <string name="back_to_login_page_btn">Back To Login Page</string>
+</resources>
