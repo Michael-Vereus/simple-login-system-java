@@ -13,3 +13,4 @@ Patch Note 04.02.13.19 :
 - Refactored LoginController return type to use LoginResponse 
 - Added a static function to construct a success return with message
 - Reminder to change the Toast to a snackbar
+- Started work on ServiceResponse for dto purposes.
