@@ -48,7 +48,7 @@ public class MainActivity extends AppCompatActivity {
 
                 startActivity(intent);
             } else {
-                Toast.makeText(MainActivity.this, loginResponse.getErrorMessage(), Toast.LENGTH_SHORT).show();
+                Toast.makeText(MainActivity.this, loginResponse.getMessage(), Toast.LENGTH_SHORT).show();
             }
         });
         signUpBtn.setOnClickListener(v -> {

@@ -14,7 +14,7 @@ public class LoginResponse {
     public boolean checkStatus (){
         return this.isSuccess;
     }
-    public String getErrorMessage(){
+    public String getMessage(){
         return this.msg;
     }
     public static LoginResponse success(){
@@ -23,5 +23,6 @@ public class LoginResponse {
     public static LoginResponse failure(String reason){
         return new LoginResponse(false, reason);
     }
+    public static LoginResponse successWithMessage(String message) { return new LoginResponse(true, message); }
 }
 

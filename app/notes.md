@@ -7,3 +7,9 @@ Patch Note 04.02.09.49 :
 - added DTO for Login Response
 - changed logic for checking in Controller
 - added error handling for empty input fields not just a generic one
+
+Patch Note 04.02.13.19 : 
+- Fixed a logic flaw where the function to execute from login service is called first before the input validation
+- Refactored LoginController return type to use LoginResponse 
+- Added a static function to construct a success return with message
+- Reminder to change the Toast to a snackbar

@@ -16,6 +16,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.mika.simpleloginsystem.controller.LoginController;
+import com.mika.simpleloginsystem.dto.LoginResponse;
 
 public class sign_up extends AppCompatActivity {
 
@@ -48,9 +49,9 @@ public class sign_up extends AppCompatActivity {
             String usrname = username.getText().toString();
             String passwrd = password.getText().toString();
 
-            String msg = lc.signUp(usrname, passwrd);
+            LoginResponse loginResponse = lc.signUp(usrname, passwrd);
 
-            Toast.makeText(sign_up.this, msg , Toast.LENGTH_SHORT).show();
+            Toast.makeText(sign_up.this, loginResponse.getMessage() , Toast.LENGTH_SHORT).show();
         });
     }
     protected void confirmationDisplay(Context curContext, Class toClass,String dialogMessage){
