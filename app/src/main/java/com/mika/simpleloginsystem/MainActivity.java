@@ -15,6 +15,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.mika.simpleloginsystem.controller.LoginController;
+import com.mika.simpleloginsystem.dto.LoginResponse;
 
 public class MainActivity extends AppCompatActivity {
     private EditText usrInput, passInput;
@@ -40,14 +41,14 @@ public class MainActivity extends AppCompatActivity {
             String username = usrInput.getText().toString();
             String password = passInput.getText().toString();
 
-            boolean returnStatus = lc.login(username, password);
+            LoginResponse loginResponse = lc.login(username, password);
 
-            if (returnStatus){
+            if (loginResponse.checkStatus()){
                 Intent intent = new Intent(MainActivity.this, welcomeScreen.class);
 
                 startActivity(intent);
             } else {
-                Toast.makeText(MainActivity.this, "Failed to verify credentials please check for typos", Toast.LENGTH_SHORT).show();
+                Toast.makeText(MainActivity.this, loginResponse.getErrorMessage(), Toast.LENGTH_SHORT).show();
             }
         });
         signUpBtn.setOnClickListener(v -> {

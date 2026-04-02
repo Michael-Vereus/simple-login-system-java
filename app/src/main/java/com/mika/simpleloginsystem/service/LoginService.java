@@ -21,11 +21,14 @@ public class LoginService {
         return true;
     }
     public boolean crceateAcc(String username, String password){
-        if(username.isEmpty() || password.isEmpty()){
-            return false;
+        boolean setStatus ;
+        try {
+            User newAccount = new User(username, password);
+            setStatus = lr.insertNewAcc(newAccount);
+        } catch (Exception e){
+            setStatus = false;
         }
-        User newAccount = new User(username, password);
 
-        return lr.insertNewAcc(newAccount);
+        return setStatus;
     }
 }

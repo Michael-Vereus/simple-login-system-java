@@ -48,13 +48,8 @@ public class sign_up extends AppCompatActivity {
             String usrname = username.getText().toString();
             String passwrd = password.getText().toString();
 
-            boolean status = lc.signUp(usrname, passwrd);
-            String msg;
-            if (status){
-                msg = "Sign Up Successfull";
-            } else {
-                msg = "Failed to Sign Up";
-            }
+            String msg = lc.signUp(usrname, passwrd);
+
             Toast.makeText(sign_up.this, msg , Toast.LENGTH_SHORT).show();
         });
     }
