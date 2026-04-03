@@ -20,3 +20,9 @@ Patch Note 04.03.13.54 :
 - Changed input border background to dark blue instead of white
 - Added a Logo / imageview on sign up and login page.
 - Fixed right and left margin on sign up page by literally just adding a div like on the xml structure
+
+Patch Note 04.03.19.37 : 
+- Added username and password validation in user service
+- Removed uneccessary comments in some part of the code
+- Refactored some repeated checking logic to a point to a single function on login service
+- Note to self to add an Enum for error message for a consistent message
