@@ -14,3 +14,9 @@ Patch Note 04.02.13.19 :
 - Added a static function to construct a success return with message
 - Reminder to change the Toast to a snackbar
 - Started work on ServiceResponse for dto purposes.
+
+Patch Note 04.03.13.54 : 
+- Finished refactoring LoginService to use ServiceResponse when passing a data to LoginController
+- Changed input border background to dark blue instead of white
+- Added a Logo / imageview on sign up and login page.
+- Fixed right and left margin on sign up page by literally just adding a div like on the xml structure

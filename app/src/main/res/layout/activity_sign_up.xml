@@ -1,83 +1,108 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center"
-    tools:context=".sign_up">
+    android:gravity="center">
 
-    <TextView
-        android:layout_width="200dp"
-        android:layout_height="wrap_content"
-        android:text="@string/sign_up_title"
-        android:gravity="center"
-        android:textSize="30sp"
-    />
-
+    <!-- inner container kayak div jatuh e    -->
     <LinearLayout
-        android:layout_marginTop="50dp"
-        android:layout_width="300dp"
-        android:layout_height="50dp"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        >
-        <TextView
-            android:layout_width="100dp"
-            android:layout_height="wrap_content"
-            android:text="@string/username"
-            android:gravity="center"
-        />
-
-        <EditText
-            android:id="@+id/inputUsername"
-            android:layout_width="200dp"
-            android:layout_height="wrap_content"
-            android:hint="@string/enter_username"
-            android:inputType="text"
-            android:background="@drawable/input_border"
-        />
-    </LinearLayout>
-
-    <LinearLayout
-        android:layout_marginTop="20dp"
-        android:layout_width="300dp"
-        android:layout_height="50dp"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        >
-        <TextView
-            android:layout_width="100dp"
-            android:layout_height="wrap_content"
-            android:text="@string/password"
-            android:gravity="center"
-        />
-
-        <EditText
-            android:id="@+id/inputPassword"
-            android:layout_width="200dp"
-            android:layout_height="wrap_content"
-            android:hint="@string/enter_password"
-            android:inputType="textPassword"
-            android:background="@drawable/input_border"
-        />
-    </LinearLayout>
-
-    <Button
-        android:id="@+id/signUp"
-        android:layout_marginTop="50dp"
-        android:layout_width="100dp"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/sign_up_btn"
-    />
-    <Button
-        android:id="@+id/backToLoginPage"
-        android:layout_marginTop="150dp"
-        android:layout_width="200dp"
-        android:layout_height="wrap_content"
-        android:text="@string/back_to_login_page_btn"
-    />
+        android:layout_margin="30dp"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/logo_snr"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sign_up_title"
+            android:textSize="30sp"
+            android:gravity="center"/>
+
+
+        <!-- bagian input username -->
+        <LinearLayout
+            android:layout_marginTop="50dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/username"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:background="@drawable/label_border"
+                android:layout_marginEnd="5dp"/>
+
+            <EditText
+                android:id="@+id/inputUsername"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+                android:hint="@string/enter_username"
+                android:inputType="text"
+                android:maxLength="20"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:background="@drawable/input_border"/>
+        </LinearLayout>
+
+
+        <!-- bgian input pass -->
+        <LinearLayout
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:text="@string/password"
+                android:gravity="center"
+                android:textColor="@color/white"
+                android:background="@drawable/label_border"
+                android:layout_marginEnd="5dp"/>
+
+            <EditText
+                android:id="@+id/inputPassword"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+                android:hint="@string/enter_password"
+                android:inputType="textPassword"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white"
+                android:background="@drawable/input_border"/>
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/signUp"
+            android:layout_marginTop="50dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sign_up_btn"/>
+
+
+        <Button
+            android:id="@+id/backToLoginPage"
+            android:layout_marginTop="40dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/back_to_login_page_btn"/>
+
+    </LinearLayout>
 
 </LinearLayout>

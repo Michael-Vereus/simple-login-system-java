@@ -2,6 +2,7 @@ package com.mika.simpleloginsystem.service;
 
 import android.content.Context;
 
+import com.mika.simpleloginsystem.dto.ServiceResponse;
 import com.mika.simpleloginsystem.model.User;
 import com.mika.simpleloginsystem.repository.LoginRepository;
 
@@ -13,22 +14,26 @@ public class LoginService {
     public String test(){
         return lr.test();
     }
-    public boolean authenticate(String username, String password){
+    public ServiceResponse authenticate(String username, String password){
+        //  needed to add a checking before passing it into db such as checking if
+        //  the password is more than 3 chars and contain special char and
+        // a checking for username if the username is more than 3 chars
         User userFound = lr.findUserByNameAndPassword(username, password);
         if (userFound == null){
-            return false;
+            return ServiceResponse.fail("Failed to log in please check ur credentials");
         }
-        return true;
+        return ServiceResponse.success();
     }
-    public boolean crceateAcc(String username, String password){
-        boolean setStatus ;
-        try {
-            User newAccount = new User(username, password);
-            setStatus = lr.insertNewAcc(newAccount);
-        } catch (Exception e){
-            setStatus = false;
-        }
+    public ServiceResponse crceateAcc(String username, String password){
+        boolean setStatus = false;
 
-        return setStatus;
+        User newAccount = new User(username, password);
+        setStatus = lr.insertNewAcc(newAccount);
+
+        if(setStatus) {
+            return ServiceResponse.success();
+        } else {
+            return ServiceResponse.fail("Sign Up Failed please try again later");
+        }
     }
 }

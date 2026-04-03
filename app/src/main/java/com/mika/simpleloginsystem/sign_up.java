@@ -21,6 +21,7 @@ import com.mika.simpleloginsystem.dto.LoginResponse;
 public class sign_up extends AppCompatActivity {
 
     private Button back, signUp;
+    private LoginResponse loginResponse;
     private LoginController lc;
     private EditText username, password;
 
@@ -30,7 +31,7 @@ public class sign_up extends AppCompatActivity {
         setContentView(R.layout.activity_sign_up);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            v.setPadding(systemBars.left, systemBars.top , systemBars.right, systemBars.bottom);
             return insets;
         });
 
@@ -39,6 +40,7 @@ public class sign_up extends AppCompatActivity {
         back = findViewById(R.id.backToLoginPage);
         signUp = findViewById(R.id.signUp);
         lc = new LoginController(sign_up.this);
+
 
         back.setOnClickListener(v -> {
             String msg = "Are you sure want to go back to login page ?";
